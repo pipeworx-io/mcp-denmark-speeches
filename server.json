@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/denmark-speeches",
+  "title": "Denmark Speeches",
+  "description": "Danish parliamentary speeches -- who said what in the Folketing chamber, searchable. Fleet #4729…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/denmark-speeches",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-denmark-speeches",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/denmark-speeches/mcp"
+    }
+  ]
+}
